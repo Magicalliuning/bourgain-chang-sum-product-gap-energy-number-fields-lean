@@ -1,0 +1,19 @@
+{
+  "challenge_module": "M19.Statement",
+  "solution_module": "M19.NumberFieldSumProduct",
+  "audit_module": "M19.Audit",
+  "theorems": [
+    "M19.unconditional_bourgain_chang_few_products_many_sums",
+    "M19.unconditional_few_sums_many_products",
+    "M19.unconditional_four_way_sum_diff_prod_ratio",
+    "M19.unconditional_three_set_asymptotic_sum_product",
+    "M19.unconditional_gap_multiplicative_expansion",
+    "M19.unconditional_ggp_additive_expansion",
+    "M19.unconditional_subring_obstruction_and_low_rep_count"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "title": "Unconditional Bourgain–Chang Few-Products–Many-Sums, Few-Sums–Many-Products, Four-Way Sum/Difference/Product/Ratio Conjectures, Three-Set Sum–Product, Generalized AP/GP Expansion, Approximate Subring Obstruction, and Low-Multiplicity Representation Trade-offs over Arbitrary Number Fields",
+  "repository": "Magicalliuning/bourgain-chang-sum-product-gap-energy-number-fields-lean",
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "upstream_dependencies": [
+    {
+      "name": "Arithmetic",
+      "repository": "lsernau/abc-lean",
+      "rev": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+      "license": "MIT",
+      "declarations": [
+        "Theorems.erdos_szemeredi_explicit",
+        "Theorems.erdos_szemeredi_three_sets"
+      ],
+      "independent_verification": "https://math.mit.edu/~drew/abc-lean/"
+    }
+  ],
+  "target": {
+    "source": "Bourgain–Chang polynomial-doubling few-products–many-sums & few-sums–many-products, four-way sum/difference/product/ratio conjectures, three-set sum–product, d-dimensional GAP/GGP h-fold expansion, approximate subring obstruction, and low-multiplicity h-fold representation trade-offs over arbitrary number fields",
+    "declarations": [
+      "M19.unconditional_bourgain_chang_few_products_many_sums",
+      "M19.unconditional_few_sums_many_products",
+      "M19.unconditional_four_way_sum_diff_prod_ratio",
+      "M19.unconditional_three_set_asymptotic_sum_product",
+      "M19.unconditional_gap_multiplicative_expansion",
+      "M19.unconditional_ggp_additive_expansion",
+      "M19.unconditional_subring_obstruction_and_low_rep_count"
+    ],
+    "msc": ["11B30", "11B13", "11B25", "05D05"]
+  },
+  "verified_modules": {
+    "M19.Statement": {"lines": 188, "elapsed_sec": 42.19, "peak_rss_gib": 6.58},
+    "M19.NumberFieldSumProduct": {"lines": 801, "elapsed_sec": 73.88, "peak_rss_gib": 7.07},
+    "M19.Audit": {"lines": 66, "elapsed_sec": 32.15, "peak_rss_gib": 6.96},
+    "M19": {"lines": 3, "elapsed_sec": 36.57, "peak_rss_gib": 6.95}
+  },
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "palomar_status": "manifest_prepared_not_yet_submitted"
+}

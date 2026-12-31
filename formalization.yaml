@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Unconditional Bourgain–Chang Few-Products–Many-Sums, Few-Sums–Many-Products, Four-Way Sum/Difference/Product/Ratio Conjectures, Three-Set Sum–Product, Generalized AP/GP Expansion, Approximate Subring Obstruction, and Low-Multiplicity Representation Trade-offs over Arbitrary Number Fields"
+  description: >-
+    Unconditional Lean 4 (v4.36.0) formalization combining lsernau/abc-lean's
+    Theorems.erdos_szemeredi_explicit and Theorems.erdos_szemeredi_three_sets with
+    Mathlib's Plünnecke–Ruzsa inequalities to establish seven additive–multiplicative
+    combinatorics theorems over arbitrary number fields K: (1) full Bourgain–Chang
+    polynomial-doubling few-products–many-sums conjecture (sharp h - eps exponent and
+    arbitrary power growth for any delta < 1); (2) dual few-sums–many-products
+    conjecture; (3) four-way difference–ratio, sum–ratio, difference–product, and
+    arbitrary-eps h-fold sum–product over K; (4) threshold-free three-set sum–product;
+    (5–6) h-fold multiplicative/additive expansion of proper d-dimensional GAPs and
+    GGPs and 1D APs/GPs; and (7) characteristic-zero approximate subring obstruction
+    and low-multiplicity h-fold representation trade-offs.
+  authors:
+    - "Magicalliuning"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Magicalliuning"
+
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+  msc2020:
+    - "11B30"
+    - "11B13"
+    - "11B25"
+    - "05D05"
+
+sources:
+  - title: "On the size of k-fold sum and product sets of integers"
+    authors:
+      - "J. Bourgain"
+      - "M.-C. Chang"
+    year: 2004
+  - title: "On sums and products of integers"
+    authors:
+      - "P. Erdős"
+      - "E. Szemerédi"
+    year: 1983
+  - title: "Factorization in generalized arithmetic progressions and applications to the Erdős–Szemerédi sum-product problems"
+    authors:
+      - "M.-C. Chang"
+    year: 2003
+
+Lean:
+  version: "leanprover/lean4:v4.36.0"
+  mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  upstream:
+    - name: "lsernau/abc-lean"
+      rev: "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+      declarations:
+        - "Theorems.erdos_szemeredi_explicit"
+        - "Theorems.erdos_szemeredi_three_sets"
+
+entries:
+  - name: "M19.unconditional_bourgain_chang_few_products_many_sums"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.BourgainChangFewProductsManySumsStmt"
+    status: "proved"
+  - name: "M19.unconditional_few_sums_many_products"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.FewSumsManyProductsStmt"
+    status: "proved"
+  - name: "M19.unconditional_four_way_sum_diff_prod_ratio"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.FourWaySumDiffProdRatioStmt"
+    status: "proved"
+  - name: "M19.unconditional_three_set_asymptotic_sum_product"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.ThreeSetAsymptoticSumProductStmt"
+    status: "proved"
+  - name: "M19.unconditional_gap_multiplicative_expansion"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.GAPMultiplicativeExpansionStmt"
+    status: "proved"
+  - name: "M19.unconditional_ggp_additive_expansion"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.GGPAdditiveExpansionStmt"
+    status: "proved"
+  - name: "M19.unconditional_subring_obstruction_and_low_rep_count"
+    file: "M19/NumberFieldSumProduct.lean"
+    statement: "M19.SubringObstructionAndLowRepCountStmt"
+    status: "proved"
